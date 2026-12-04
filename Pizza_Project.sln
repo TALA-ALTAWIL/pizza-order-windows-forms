@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pizza_Project", "Pizza_Project.csproj", "{AF52E709-8F05-4F16-8E4D-76D2D52E7161}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AF52E709-8F05-4F16-8E4D-76D2D52E7161}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF52E709-8F05-4F16-8E4D-76D2D52E7161}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF52E709-8F05-4F16-8E4D-76D2D52E7161}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF52E709-8F05-4F16-8E4D-76D2D52E7161}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {86C9568D-0FB0-4FBA-B477-85FF49E5B7A3}
+	EndGlobalSection
+EndGlobal
